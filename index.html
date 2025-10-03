@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>26 Elogios — Alfabeto</title>
+  <style>
+    :root{
+      --bg-1: #2b0d0d;
+      --bg-2: #3a0f0f;
+      --accent: #b91c1c;
+      --accent-2: #dc2626;
+      --card: #3f0e0e;
+      --muted: #e5b8b8;
+      --glass: rgba(255,255,255,0.04);
+      --radius: 12px;
+      --maxw: 980px;
+    }
+
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      background: linear-gradient(180deg,var(--bg-1) 0%, var(--bg-2) 100%);
+      color: #fceaea;
+      display:flex;
+      justify-content:center;
+      padding:36px 16px;
+      min-height:100vh;
+    }
+
+    .container{width:100%;max-width:var(--maxw);display:flex;flex-direction:column;flex:1;}
+
+    header{display:flex;align-items:center;gap:16px;margin-bottom:18px}
+    .brand{display:flex;gap:12px;align-items:center}
+    .logo{width:56px;height:56px;border-radius:10px;background:linear-gradient(135deg,var(--accent),var(--accent-2));display:flex;align-items:center;justify-content:center;font-weight:700;font-size:20px;box-shadow:0 6px 20px rgba(0,0,0,0.5)}
+    h1{font-size:20px;margin:0}
+    p.lead{margin:0;color:var(--muted);font-size:13px}
+
+    .panel{margin-top:14px;background: linear-gradient(180deg, rgba(255,255,255,0.04), rgba(255,255,255,0.02));border-radius:var(--radius);padding:18px;box-shadow: 0 8px 30px rgba(2,6,23,0.6);border:1px solid rgba(255,255,255,0.08)}
+
+    .grid{display:grid;grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));gap:12px;margin-top:12px}
+    .card{background: linear-gradient(180deg, rgba(255,255,255,0.02), var(--glass));border-radius:10px;padding:14px;border:1px solid rgba(255,255,255,0.08);min-height:90px;display:flex;flex-direction:column;gap:8px;justify-content:center;transition:transform .18s ease, box-shadow .18s ease}
+    .card:hover{transform:translateY(-6px);box-shadow:0 12px 36px rgba(0,0,0,0.6)}
+
+    .letter{width:48px;height:48px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:18px;background:linear-gradient(135deg, rgba(255,255,255,0.06), rgba(255,255,255,0.02));color:var(--accent-2);box-shadow: inset 0 -6px 18px rgba(0,0,0,0.35)}
+    .text{font-size:14px;color:#ffecec}
+    .sub{font-size:12px;color:var(--muted)}
+
+    footer{margin-top:auto;color:var(--muted);font-size:13px;text-align:center;padding:16px 0;}
+
+    nav{display:flex;gap:12px;margin:16px 0;}
+    nav button{
+      background: linear-gradient(135deg,var(--accent),var(--accent-2));
+      border:none;color:white;
+      padding:8px 14px;border-radius:8px;
+      cursor:pointer;font-weight:600;
+      transition:0.2s;
+    }
+    nav button:hover{opacity:0.9}
+
+    #secret-panel{display:none;margin-top:14px}
+    .hidden{display:none}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo"><p id="vid">N</p></div>
+        <div>
+          <h1>Para você, seu alfabeto de elogios Niccc</h1>
+          <p class="lead">Para cada letra, um elogio e um mini significado.</p>
+        </div>
+      </div>
+    </header>
+
+    <!-- Navegação -->
+    <nav>
+      <button onclick="showPanel('main')">Elogios</button>
+      <button onclick="showPanel('secret')">Aba Secreta</button>
+    </nav>
+
+    <!-- Painel Principal -->
+    <section id="main-panel" class="panel" role="region" aria-label="Elogios do alfabeto">
+      <!-- TODO: aqui continua igual a sua grid já feita (não mexi) -->
+      <div class="grid">
+       <article class="card"><div style="display:flex;gap:12px;align-items:center"><div class="letter">A</div><div><div class="text">Admirável — você é um símbolo inigualável de sonhos e desejos.</div><div class="sub">Você inspira as pessoas próximas a você. vulgo eu kkkkkk</div></div></div></article> <article class="card"><div style="display:flex;gap:12px;align-items:center"><div class="letter">B</div><div><div class="text">Bonita — sua beleza é cativante e conquista qualquer um.</div><div class="sub">bonita ao ponto de que se eu ver sorrir, minha alma logo saí daqui.</div></div></div></article> <article class="card"><div style="display:flex;gap:12px;align-items:center"><div class="letter">C</div><div><div class="text">Charmosa - seu charme prende a atenção de todos que te olham.</div><div class="sub">seu jeito único de ser, a sua maneira de existir, é o seu charme, me prende kkkk.</div></div></div></article> <article class="card"><div style="display:flex;gap:12px;align-items:center"><div class="letter">D</div><div><div class="text">Deusa — com a beleza de milhões de galaxias, onde existem trilhões de estrelas, o seu brilho é unico .</div><div class="sub">divina, dignissima, diva, são muitos, mas deusa é qual te define da melhor forma, afiinal, uma deusa é tudo isso e muito mais.</div></div></div></article> <article class="card"><div style="display:flex;gap:12px;align-items:center"><div class="letter">E</div><div><div class="text">Engraçada — sendo você mesma, faz a vida ser mais leve e engraçada.</div><div class="sub">mesmo em momentos díficeis, consegui tirar um sorriso ou uma risada daqueles que mais precisam.</div></div></div></article> <article class="card"><div style="display:flex;gap:12px;align-items:center"><div class="letter">F</div><div><div class="text">Flameguista — pra você, esse é um ótimo elogio, afinal é o seu time, é o foda kkkkk.</div><div class="sub">torcedora e feliz com seu time a maior parte do tempo, e nele tem seu marido, vulgo arrascaeta kkkk.</div></div></div></article> <article class="card"><div style="display:flex;gap:12px;align-items:center"><div class="letter">G</div><div><div class="text">Gentil — você sempre tenta ajudar os outros e é a melhor nisso.</div><div class="sub">ajuda a todos e merece todos os prémios e reconhecimentos por isso, é a melhor!</div></div></div></article> <article class="card"><div style="display:flex;gap:12px;align-items:center"><div class="letter">H</div><div><div class="text">Hiper — não preciso dizer o quanto você é Hiper né? É incrível em tudo.</div><div class="sub">Sabe fazer várias coisas e é boa em todas elas, é incrível nic, sempre vai ser!.</div></div></div></article> <article class="card"><div style="display:flex;gap:12px;align-items:center"><div class="letter">I</div><div><div class="text">irresistível — em muitos momentos eu te falei sobre sua capacidade de ser incrível, e isso te torna irresistível.</div><div class="sub">sendo você, vai conquistar tudo que quiser e realizar todos seus sonhos.</div></div></div></article> <article class="card"><div style="display:flex;gap:12px;align-items:center"><div class="letter">J</div><div><div class="text">Jasmin — única como a flor, linda e elegante.</div><div class="sub">seu jeito lindo, sua maneira única de ser, sua vida basicamente, te torna a garota perfeita.</div></div></div></article> <article class="card"><div style="display:flex;gap:12px;align-items:center"><div class="letter">K</div><div><div class="text">Kind — gentil com todos e principalmente com aqueles que merecem.</div><div class="sub">boa, justa, uma pessoa que sempre é sua melhor versão.</div></div></div></article> <article class="card"><div style="display:flex;gap:12px;align-items:center"><div class="letter">L</div><div><div class="text">Linda — linda como a lua, brilhante como o sol.</div><div class="sub">você é linda Nic, um brilho e uma luz indescritível, aos meus olhos você é A Deusa, é linda.</div></div></div></article> <article class="card"><div style="display:flex;gap:12px;align-items:center"><div class="letter">M</div><div><div class="text">Maravilhosa — o resumo de personalidade, beleza, jeitinho de ser, é mais uma palavra sinônimo de íncrivel.</div><div class="sub">já é tudo isso, já é uma maravilha, já é a garota mais maravilhosa do universo.</div></div></div></article> <article class="card"><div style="display:flex;gap:12px;align-items:center"><div class="letter">N</div><div><div class="text">Nic — o seu nome é o um elogio, afinal, é você, e merece ser elogiada sempre.</div><div class="sub">me motiva, me deixa feliz e me faz querer melhorar sempre, é você.</div></div></div></article> <article class="card"><div style="display:flex;gap:12px;align-items:center"><div class="letter">O</div><div><div class="text">Observadora — qualquer único detalhe diferente, você percebe e descobre o que aconteceu.</div><div class="sub">busca o motivo, encontra e resolve, sendo a melhor psicóloga que eu conheço.</div></div></div></article> <article class="card"><div style="display:flex;gap:12px;align-items:center"><div class="letter">P</div><div><div class="text">Perfeita — a palavra perfeição é bem abrangente, mas quando penso nela, só consigo pensar em você, afinal, pra mim você é uma perfeição e sempre vai ser.</div><div class="sub">o que eu posso dizer sobre alguém que sempre me deixa sem palavras?.</div></div></div></article> <article class="card"><div style="display:flex;gap:12px;align-items:center"><div class="letter">Q</div><div><div class="text">Querida — é sempre bom quando está por perto, é um calor bom.</div><div class="sub">é um sentimento bom e acolhedor.</div></div></div></article> <article class="card"><div style="display:flex;gap:12px;align-items:center"><div class="letter">R</div><div><div class="text">Rara — não existe nínguem como você, afinal você é única, é especial.</div><div class="sub">não tem quem à supere e nem quem assuma seu lugar, é só seu.</div></div></div></article> <article class="card"><div style="display:flex;gap:12px;align-items:center"><div class="letter">S</div><div><div class="text">Selena — selena na mitologia grega é a deusa da lua, mas você é infinitamente mais linda e Deusa do que ela.</div><div class="sub">já da pra mudar pra "Nicoli, a deusa grega da lua", eu apoio em.</div></div></div></article> <article class="card"><div style="display:flex;gap:12px;align-items:center"><div class="letter">T</div><div><div class="text">Talentosa — além de Deusa, é talentosa, consegue fazer tudo que quer de maneira perfeita e sempre conseguirá.</div><div class="sub">meio que sempre vou estar uns degraus abaixo de ti aqui kkkkk.</div></div></div></article> <article class="card"><div style="display:flex;gap:12px;align-items:center"><div class="letter">U</div><div><div class="text">Única — de novo, eu te digo que você é única, afinal nunca é tarde pra te lembrar disso.</div><div class="sub">perfeição pura, tive até um certo infarto só de pensar kkkkkk.</div></div></div></article> <article class="card"><div style="display:flex;gap:12px;align-items:center"><div class="letter">V</div><div><div class="text">Valente — sem medo, sempre corajosa, destemida e determinada.</div><div class="sub">uma princesa que pode me matar com um tiro, é sniper né? kkkkkkk.</div></div></div></article> <article class="card"><div style="display:flex;gap:12px;align-items:center"><div class="letter">W</div><div><div class="text">Wonderful — You’re outstanding.</div><div class="sub">you are beautiful, intelligent and amazing.</div></div></div></article> <article class="card"><div style="display:flex;gap:12px;align-items:center"><div class="letter">X</div><div><div class="text">xeirosa — se tem algo que eu nunca me esqueci, é do seu perfume.</div><div class="sub">marcante e indescritível kkkkkk.</div></div></div></article> <article class="card"><div style="display:flex;gap:12px;align-items:center"><div class="letter">Y</div><div><div class="text">You — ser você é ser a garota que me deixa sem palavras.</div><div class="sub">a pergunta seria, você é perfeita por ser a Nic? ou é a nic por ser perfeita? Na minha opinião, você é perfeita por ser a Nic.</div></div></div></article> <article class="card"><div style="display:flex;gap:12px;align-items:center"><div class="letter">Z</div><div><div class="text">Z — e o último dessa parte.</div><div class="sub">z é o último, pelo menos ia ser até eu mudar de idéia e fazer a outra aba ali, então, aproveita tá? kkkkk</div></div></div></article>
+      </div>
+    </section>
+
+    <!-- Painel Secreto -->
+    <section id="secret-panel" class="panel" role="region" aria-label="Aba Secreta">
+      <div id="password-area">
+        <p style="color:var(--muted);font-size:14px;">Digite a senha para acessar:</p>
+        <input type="password" id="password" style="padding:6px;border-radius:6px;border:none;outline:none;">
+        <button onclick="checkPassword()">Entrar</button>
+      </div>
+      <div id="secret-content" class="hidden">
+        <article class="card">
+          <div class="text">Demorou, até que bastante, mas eu fiz o meu melhor e tentei expressar um pouco de cada pensamento meu em relação a você, pode não ter tido quase nada de safado, mas logo vai ter se quiser<br> E agora Nic? eu te digo que não existem elogios o suficiente para te descrever ou que possam te deixar bem, você é tudo de bom pra mim e sempre vai ser, você é a pessoa que eu penso ao ouvir "Velha Infância", então, eu espero que você tenha gostado Nic, <br>com amor: Bru, o seu bobinho kkkkk</div>
+        </article>
+      </div>
+    </section>
+
+    <footer>direitos reservados a garota mais linda, maravilhosa e merecedora de todas as coisas desse mundo, você, Nic❤️</footer>
+  </div>
+
+  <script>
+    function showPanel(panel){
+      document.getElementById('main-panel').style.display = panel==='main' ? 'block':'none';
+      document.getElementById('secret-panel').style.display = panel==='secret' ? 'block':'none';
+    }
+    function checkPassword(){
+      const pass = document.getElementById("password").value;
+      if(pass === "1509"){ // <- aqui você define a senha
+        document.getElementById("password-area").classList.add("hidden");
+        document.getElementById("secret-content").classList.remove("hidden");
+      } else {
+        alert("Senha incorreta!");
+      }
+    }
+    // iniciar mostrando os elogios
+    showPanel('main');
+  </script>
+</body>
+</html>  
